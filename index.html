@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포모도르 & Todo 대시보드</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <h1>생산성 대시보드</h1>
+        <p>포모도르 타이머와 할 일 목록으로 집중 시간을 관리하세요.</p>
+    </header>
+
+    <main class="dashboard-content">
+
+        <section class="pomodoro-section">
+            <h2>⏱️ 포모도르 타이머</h2>
+            
+            <div class="timer-display">
+                <span class="minutes">25</span>:<span class="seconds">00</span>
+            </div>
+            
+            <div class="timer-controls">
+                <button type="button" class="btn-start">시작</button>
+                <button type="button" class="btn-stop">정지</button>
+                <button type="button" class="btn-reset">초기화</button>
+            </div>
+        </section>
+
+        <section class="todo-section">
+            <h2>📝 오늘의 할 일 목록</h2>
+            
+            <form class="todo-form" onsubmit="return false;">
+                <input type="text" class="todo-input" placeholder="새로운 할 일을 입력하세요..." required>
+                <button type="submit" class="btn-add">등록</button>
+            </form>
+            
+            <div class="todo-list-container">
+                <ul class="todo-list">
+                    <li class="todo-item">
+                        <input type="checkbox" id="todo-1">
+                        <label for="todo-1">HTML5 뼈대 구조 검토하기</label>
+                    </li>
+                    <li class="todo-item">
+                        <input type="checkbox" id="todo-2">
+                        <label for="todo-2">CSS 스타일링 가이드 작성하기</label>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
